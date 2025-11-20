@@ -32,7 +32,7 @@ Proyek ini adalah aplikasi Android sederhana yang berfungsi sebagai studi kasus 
 
 1.  **Clone Repositori:**
     ```bash
-    git clone [https://github.com/UsernameAnda/NamaRepoAnda.git](https://github.com/UsernameAnda/NamaRepoAnda.git)
+    git clone [[https://github.com/UsernameAnda/NamaRepoAnda.git](https://github.com/UsernameAnda/NamaRepoAnda.git](https://github.com/Bobbb00/contentprovider2.git))
     ```
 2.  **Buka di Android Studio** dan tunggu sinkronisasi Gradle selesai.
 3.  Klik tombol **Run** (panah hijau) pada perangkat atau emulator Anda.
